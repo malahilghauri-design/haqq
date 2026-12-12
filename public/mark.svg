@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" role="img" aria-label="Haqq mark">
+  <defs>
+    <linearGradient id="markGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E85D9B"/>
+      <stop offset="1" stop-color="#9B7ED9"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="144" height="144" rx="40" fill="url(#markGrad)"/>
+  <circle cx="118" cy="26" r="7" fill="#FFD9E8"/>
+  <circle cx="26" cy="118" r="5" fill="#FFF3F8" opacity="0.85"/>
+  <text x="72" y="106" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="76" fill="#FFFFFF">ح</text>
+</svg>
