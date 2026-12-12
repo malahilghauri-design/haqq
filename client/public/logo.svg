@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 200" role="img" aria-label="Haqq logo">
+  <defs>
+    <linearGradient id="markGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E85D9B"/>
+      <stop offset="1" stop-color="#9B7ED9"/>
+    </linearGradient>
+  </defs>
+  <!-- Rounded petal mark with the Urdu letter hah -->
+  <g transform="translate(16,28)">
+    <rect x="0" y="0" width="144" height="144" rx="40" fill="url(#markGrad)"/>
+    <circle cx="118" cy="26" r="7" fill="#FFD9E8"/>
+    <circle cx="26" cy="118" r="5" fill="#FFF3F8" opacity="0.85"/>
+    <text x="72" y="106" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="76" fill="#FFFFFF">ح</text>
+  </g>
+  <text x="188" y="100" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-size="66" font-weight="800" letter-spacing="8" fill="#5B2A4A">HAQQ</text>
+  <text x="192" y="142" font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="#C7437F">حق</text>
+  <text x="264" y="142" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif" font-size="18" letter-spacing="3" fill="#8A6B7E">KNOW YOUR RIGHTS</text>
+  <path d="M596 40 l3.5 8.5 8.5 3.5 -8.5 3.5 -3.5 8.5 -3.5 -8.5 -8.5 -3.5 8.5 -3.5 Z" fill="#E85D9B"/>
+  <circle cx="574" cy="152" r="4" fill="#9B7ED9"/>
+</svg>
