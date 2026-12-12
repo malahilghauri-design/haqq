@@ -1,0 +1,1 @@
+{"dependencies":{"express":"^4.21.2"},"name":"haqq-server","private":true,"scripts":{"start":"node --env-file=.env server.js"},"type":"module","version":"1.0.0"}
