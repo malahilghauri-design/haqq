@@ -101,3 +101,21 @@ Haqq gives general information only. It is not legal or medical advice. In an em
 ## Status
 
 Built locally. Not pushed to GitHub and not submitted to Devpost. See `RESEARCH-NOTES.md` for sources and open verification items.
+
+
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/01-home.png" alt="Home" width="220">
+  <img src="screenshots/02-health.png" alt="Health" width="220">
+  <img src="screenshots/03-education.png" alt="Education" width="220">
+  <img src="screenshots/04-safety.png" alt="Safety" width="220">
+  <img src="screenshots/05-advocacy.png" alt="Advocacy" width="220">
+</p>
+<p align="center">
+  <img src="screenshots/06-islamic-rights.png" alt="Islamic rights" width="220">
+  <img src="screenshots/07-law-checker.png" alt="Law checker" width="220">
+  <img src="screenshots/08-harassed-guide.png" alt="Harassed guide" width="220">
+  <img src="screenshots/09-discreet-mode.png" alt="Discreet mode" width="220">
+  <img src="screenshots/10-urdu.png" alt="Urdu" width="220">
+</p>
