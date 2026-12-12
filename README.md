@@ -113,9 +113,9 @@ Built locally. Not pushed to GitHub and not submitted to Devpost. See `RESEARCH-
   <img src="screenshots/05-advocacy.png" alt="Advocacy" width="220">
 </p>
 <p align="center">
-  <img src="screenshots/06-islamic-rights.png" alt="Islamic rights" width="220">
-  <img src="screenshots/07-law-checker.png" alt="Law checker" width="220">
-  <img src="screenshots/08-harassed-guide.png" alt="Harassed guide" width="220">
-  <img src="screenshots/09-discreet-mode.png" alt="Discreet mode" width="220">
-  <img src="screenshots/10-urdu.png" alt="Urdu" width="220">
+    <img src="screenshots/06-law-checker.png" alt="Law checker" width="220">
+  <img src="screenshots/07-islamic-rights.png" alt="Islamic rights" width="220">
+  <img src="screenshots/08-discreet-mode.png" alt="Discreet mode" width="220">
+  <img src="screenshots/09-qa-answer.png" alt="Q&A answer" width="220">
+  <img src="screenshots/10-roman-urdu.png" alt="Roman Urdu" width="220">
 </p>
