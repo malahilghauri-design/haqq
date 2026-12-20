@@ -11,3 +11,10 @@ Readable text, clear contrast, public links only after approval, video text read
 
 ## Project note
 Pink design approved, tests 75/75, 14/18 sources verified, GitHub and Devpost submitted 12 Dec 2026. Never push server/.env, database, tokens. Old red/black design never push.
+
+## Animated demo update 20 December 2026
+
+Demo page at demo/index.html follows the Dark Factory visual standard Malahil approved: animated particle background, aurora colour fields, four colour workflow boxes, measured metric cards, comparison table and honest limits on the page. Colours are rich and professional, motion respects reduced motion settings, and every number on the page is a measured project number.
+
+
+Distinct theme update 20 Dec 2026: bookheart motif, own palette (#fff1f6, #ec4899, #a855f7, #f59e0b), dots background pattern, animated hero scene. No shared template theme with other projects.
