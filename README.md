@@ -84,11 +84,12 @@ Then open http://localhost:5173.
 
 ## Tests
 
-`npm test` runs 33 tests in three files:
+`npm test` runs 75 tests in six files (rechecked 26 December 2026, all passing):
 
 - `tests/retrieval.test.js` (17 tests): the Q and A returns the right source for 9 sample in-scope questions (plus one Roman Urdu question) and refuses 6 out-of-scope questions and empty questions.
 - `tests/lawChecker.test.js` (10 tests): the law checker returns the correct minimum age and law for each of the five verified provinces, marks Gilgit-Baltistan and Azad Jammu and Kashmir as unverified, and returns null for an unknown province.
 - `tests/content.test.js` (6 tests): every helpline has a valid `tel:` number and no empty fields, emergency numbers are present, every statistic and health item carries a source, no scholarship prints an unverified deadline, and no em dash or en dash appears in any user-facing content string.
+- `tests/security.test.js` (19 tests), `tests/rag.test.js` (20 tests) and `tests/db.test.js` (3 tests): security headers and input rejection, sourced answers and refusals, and seeded verified sources.
 
 ## Language
 
@@ -100,8 +101,7 @@ Haqq gives general information only. It is not legal or medical advice. In an em
 
 ## Status
 
-Built locally. Not pushed to GitHub and not submitted to Devpost. See `RESEARCH-NOTES.md` for sources and open verification items.
-
+See `RESEARCH-NOTES.md` for sources and open verification items, `docs/CLAIMS_LEDGER.md` for claim evidence and `docs/EVALUATION-AND-USAGE.md` for evaluation, limits and reproducibility. No users, revenue, accuracy benchmark or real world impact is claimed. Translations are not native reviewed and some legal items remain unverified, as listed in `RESEARCH-NOTES.md`.
 
 ## Screenshots
 
@@ -113,9 +113,9 @@ Built locally. Not pushed to GitHub and not submitted to Devpost. See `RESEARCH-
   <img src="screenshots/05-advocacy.png" alt="Advocacy" width="220">
 </p>
 <p align="center">
-    <img src="screenshots/06-law-checker.png" alt="Law checker" width="220">
+  <img src="screenshots/06-law-checker.png" alt="Law checker" width="220">
   <img src="screenshots/07-islamic-rights.png" alt="Islamic rights" width="220">
   <img src="screenshots/08-discreet-mode.png" alt="Discreet mode" width="220">
-  <img src="screenshots/09-qa-answer.png" alt="Q&A answer" width="220">
+  <img src="screenshots/09-qa-answer.png" alt="Q and A answer" width="220">
   <img src="screenshots/10-roman-urdu.png" alt="Roman Urdu" width="220">
 </p>
